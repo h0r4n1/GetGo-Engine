@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GetGoClient/GetGoClient.vcxproj" Id="784f06df-7db5-4e0c-af77-d5b7289bd0a2" />
+</Solution>

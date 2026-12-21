@@ -1,0 +1,27 @@
+# Visual Studio & IDEs
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# CMake & Build Outputs
+build/
+out/
+bin/
+obj/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Compiled Binaries
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+
+# OS Generated Files
+Thumbs.db
+desktop.ini
+.DS_Store

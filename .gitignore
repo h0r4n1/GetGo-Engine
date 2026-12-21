@@ -1,0 +1,32 @@
+# Visual Studio / MSBuild
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+x64/
+Debug/
+Release/
+RelWithDebInfo/
+bin/
+obj/
+
+# CMake / Ninja
+out/
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Binaries & Intermediates
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.dll
+
+# OS Artifacts
+Thumbs.db
+Desktop.ini
